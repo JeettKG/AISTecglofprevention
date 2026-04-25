@@ -1,1 +1,11 @@
 streamlit
+leafmap
+geopandas
+folium
+streamlit-folium
+pydeck
+plotly
+pandas
+numpy
+pyogrio
+rasterio
